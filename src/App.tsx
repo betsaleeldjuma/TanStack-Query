@@ -1,4 +1,5 @@
 import Deduplication from './components/Deduplication'
+import FetchFromMultiplyEndpoints from './components/FetchFromMultiplyEndpoints'
 import RefetchInterval from './components/RefetchInterval'
 import StaleTime from './components/StaleTime'
 import TanstackQuery from './components/TanstackQuery'
@@ -10,7 +11,8 @@ const App = () => {
       {/* <Deduplication />
       <Deduplication /> */}
       {/* <StaleTime /> */}
-      <RefetchInterval />
+      {/* <RefetchInterval /> */}
+      <FetchFromMultiplyEndpoints />
     </div>
   )
 }
